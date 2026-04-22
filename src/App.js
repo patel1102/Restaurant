@@ -24,7 +24,7 @@ const RestaurantRegistrationForm = () => {
 
   return (
     <div className="form-container">
-      <h2>EVARA Restaurant Registration</h2>
+      <h2>EVARA RESTAURANT REGISTRATION</h2>
       <form onSubmit={handleSubmit}>
         <label>Restaurant Name</label>
         <input
@@ -100,5 +100,8 @@ const RestaurantRegistrationForm = () => {
     </div>
   );
 };
+
+
+
 
 export default RestaurantRegistrationForm;
