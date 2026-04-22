@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import "./RestaurantForm.css";
+import "./index.css";
 
 const RestaurantRegistrationForm = () => {
   const [formData, setFormData] = useState({
