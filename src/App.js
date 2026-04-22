@@ -12,6 +12,8 @@ const RestaurantRegistrationForm = () => {
     openingHours: ""
   });
 
+  const [submittedData, setSubmittedData] = useState(null);
+
   const handleChange = (e) => {
     setFormData({ ...formData, [e.target.name]: e.target.value });
   };
@@ -20,6 +22,7 @@ const RestaurantRegistrationForm = () => {
     e.preventDefault();
     console.log("Restaurant Registered:", formData);
     alert("Restaurant Registered Successfully!");
+    setSubmittedData(formData);
   };
 
   return (
@@ -97,6 +100,19 @@ const RestaurantRegistrationForm = () => {
 
         <button type="submit">Register</button>
       </form>
+      {/* Display submitted data */}
+      {submittedData && (
+        <div style={{ marginTop: "20px", padding: "10px", border: "1px solid #ccc" }}>
+          <h3>EVARA RESTAURANT REGISTRATION</h3>
+          <p><strong>Restaurant Name :</strong> {submittedData.restaurantName}</p>
+          <p><strong>Owner Name :</strong> {submittedData.ownerName}</p>
+          <p><strong>Email :</strong> {submittedData.email}</p>
+          <p><strong>Phone :</strong> {submittedData.phone}</p>
+          <p><strong>Address :</strong> {submittedData.address}</p>
+          <p><strong>Cuisine Type:</strong> {submittedData.cuisineType}</p>
+          <p><strong>Opening HOurs:</strong> {submittedData.openingHours}</p>
+        </div>
+      )}
     </div>
   );
 };
