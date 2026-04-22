@@ -110,7 +110,7 @@ const RestaurantRegistrationForm = () => {
           <p><strong>Phone :</strong> {submittedData.phone}</p>
           <p><strong>Address :</strong> {submittedData.address}</p>
           <p><strong>Cuisine Type:</strong> {submittedData.cuisineType}</p>
-          <p><strong>Opening HOurs:</strong> {submittedData.openingHours}</p>
+          <p><strong>Opening Hours:</strong> {submittedData.openingHours}</p>
         </div>
       )}
     </div>
